@@ -1,4 +1,4 @@
-roject title is "Predicting sales data using XG-BOOST".
+project title is "Predicting sales data using XG-BOOST".
 
 PROJECT DESCRIPTION: This project aims to predict future sales based on historical data using the XGBoost (Extreme Gradient Boosting) algorithm.
 The dataset includes features such as store information, product details, promotional offers, and previous sales records. The project involves data cleaning, feature engineering, model training, and evaluation to build an accurate predictive model.
